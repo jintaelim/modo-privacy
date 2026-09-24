@@ -1,3 +1,17 @@
+<!--
+  ⚠️ 이것은 원본이 아니라 밑글이다.
+
+  스토어에 적어낸 주소가 보여주는 글은 다른 저장소에 있다.
+
+      원본:  jintaelim/uha-project-web  →  src/todomato/privacy.js
+      주소:  https://uhaproject.vercel.app/todomato/privacy
+
+  여기만 고치면 스토어에는 아무것도 반영되지 않는다. 한 번 그렇게
+  착각했다. 고칠 일이 있으면 원본을 고치고, 이 파일은 그 뒤에 맞춘다.
+
+  앱 안 방침 화면(app/lib/l10n/app_*.arb 의 privacyBody)도 함께 본다 —
+  세 곳이 어긋나면 어느 것이 사실인지 묻게 된다.
+-->
 <!doctype html>
 <html lang="ko">
 <head>
@@ -78,7 +92,7 @@ footer { margin-top: 4rem; border-top: 1px solid var(--rule); padding-top: 1.5re
   <header>
     <p class="app">TODOMATO</p>
     <h1>개인정보 처리방침<br>Privacy Policy</h1>
-    <p class="dates">시행일 · Effective date: 2026-08-25</p>
+    <p class="dates">시행일 · Effective date: 2026-09-24</p>
   </header>
 
   <p class="lang"><a href="#en">Read in English ↓</a></p>
@@ -87,7 +101,7 @@ footer { margin-top: 4rem; border-top: 1px solid var(--rule); padding-top: 1.5re
   <section id="ko">
     <h2>한국어</h2>
 
-    <p class="lead">투두마토는 어떤 개인정보도 수집하지 않습니다. 적어둔 내용은 이 기기 안에만 남습니다.</p>
+    <p class="lead">투두마토는 어떤 개인정보도 수집하지 않습니다. 적어둔 내용은 이 기기 안에만 남습니다. 다만 <strong>음성 입력</strong>를 쓸 때만은 목소리가 기기 밖으로 나갑니다 — 아래에 그 한 가지를 따로 적어두었습니다.</p>
 
     <h3>수집하는 정보</h3>
     <p>없습니다. 이 앱은 이름, 이메일, 전화번호, 위치, 광고 식별자를 비롯한 어떤 개인정보도 수집하거나 요구하지 않습니다. 계정을 만들 필요도 없습니다.</p>
@@ -97,10 +111,25 @@ footer { margin-top: 4rem; border-top: 1px solid var(--rule); padding-top: 1.5re
     <p>무엇을 적었는지, 언제 집중했는지는 만든 사람도 볼 수 없습니다.</p>
 
     <h3>다른 곳으로 보내는 정보</h3>
-    <p>없습니다. 이 앱은 인터넷에 연결하지 않으며, 분석 도구나 광고 도구를 넣지 않았습니다. 제3자에게 제공하거나 판매하는 정보도 없습니다.</p>
+    <p>분석 도구나 광고 도구를 넣지 않았습니다. 제3자에게 제공하거나 판매하는 정보도 없습니다. 적어둔 할 일과 집중 기록은 어디로도 나가지 않습니다.</p>
+    <p>앱이 스스로 인터넷에 연결하는 곳은 <strong>음성 입력 한 곳뿐</strong>입니다. 아래를 보십시오.</p>
+
+    <h3>음성 입력 (마이크)</h3>
+    <p>할 일을 말로 담을 수 있습니다. <strong>마이크는 음성 입력을 켠 동안에만 열립니다.</strong> 말이 끝나면 저절로 닫히고, 직접 멈출 수도 있습니다. 처음 누를 때 기기가 허락을 묻고, 허락하지 않으면 이 기능만 쓰이지 않습니다. 나머지 기능은 그대로 돌아갑니다.</p>
+    <p><strong>말한 것은 기기 밖으로 나갑니다.</strong> 목소리를 글자로 바꾸는 일은 아이폰은 애플이, 안드로이드는 구글이 맡습니다. 그 과정에서 소리나 글자가 각 회사의 서버로 보내져 처리될 수 있으며, 그때는 <strong>그 회사의 방침</strong>을 따릅니다. 투두마토는 그 소리를 받아 보지도, 저장하지도 않습니다.</p>
+    <p>앱은 <strong>소리를 녹음해 두지 않습니다.</strong> 글자로 바뀐 결과만 할 일 칸에 들어가고, 그 글자는 다른 할 일과 똑같이 기기 안에만 남습니다.</p>
+    <p>음성 입력을 한 번도 쓰지 않으면, 이 앱은 <strong>인터넷에 연결하지 않습니다.</strong></p>
 
     <h3>알림</h3>
     <p>알림은 기기 안에서 정해진 시각에 뜨는 것입니다. 알림을 위해 어떤 정보도 밖으로 나가지 않습니다.</p>
+
+    <h3>내 캘린더 가져오기</h3>
+    <p>원하면 기기의 캘린더(아이폰 캘린더, 거기에 연결된 구글 캘린더 등)에 담아둔 일정을 앱 안 달력에 함께 볼 수 있습니다. <strong>이 기능은 기본으로 꺼져 있고</strong>, 켤 때 기기가 허락을 묻습니다. 설정에서 언제든 다시 끌 수 있습니다.</p>
+    <p>앱은 그 일정을 <strong>읽기만 합니다.</strong> 캘린더에 무엇을 쓰거나 고치거나 지우지 않습니다. 읽어온 일정은 화면에 보여주는 데만 쓰이고, <strong>앱이 따로 저장하거나 어디로도 보내지 않습니다.</strong></p>
+
+    <h3>달아둔 링크</h3>
+    <p>할 일이나 하위 단계에 웹 주소를 적어둘 수 있습니다. 적어둔 주소는 다른 내용과 마찬가지로 <strong>기기 안에만</strong> 저장됩니다.</p>
+    <p>주소를 누르면 기기의 브라우저가 그 주소를 엽니다. <strong>앱이 그 주소에 접속하거나 내용을 가져오지는 않습니다.</strong> 브라우저로 넘어간 뒤의 일은 그 브라우저와 그 웹사이트의 방침을 따릅니다.</p>
 
     <h3>정보를 지우는 방법</h3>
     <p>앱을 지우면 저장된 내용도 함께 사라집니다. 따로 백업하지 않으니, 옮기고 싶은 내용이 있으면 미리 적어두세요.</p>
@@ -122,7 +151,7 @@ footer { margin-top: 4rem; border-top: 1px solid var(--rule); padding-top: 1.5re
   <section id="en">
     <h2>English</h2>
 
-    <p class="lead">TodoMato collects no personal data. What you write stays on your device.</p>
+    <p class="lead">TodoMato collects no personal data. What you write stays on your device. The one exception is <strong>voice input</strong>, where your speech leaves the device — that single case is described below.</p>
 
     <h3>What we collect</h3>
     <p>Nothing. This app does not collect or ask for any personal information — no name, email, phone number, location, or advertising identifier. There is no account to create.</p>
@@ -132,10 +161,25 @@ footer { margin-top: 4rem; border-top: 1px solid var(--rule); padding-top: 1.5re
     <p>What you wrote and when you focused cannot be seen by anyone else, including the developer.</p>
 
     <h3>What we share</h3>
-    <p>Nothing. The app does not connect to the internet and includes no analytics or advertising tools. No information is shared with or sold to third parties.</p>
+    <p>The app includes no analytics or advertising tools. No information is shared with or sold to third parties. Your tasks and focus records never leave the device.</p>
+    <p>The only place the app reaches the internet is <strong>voice input</strong>. See below.</p>
+
+    <h3>Voice input (microphone)</h3>
+    <p>You can add a task by speaking. <strong>The microphone is open only while voice input is running.</strong> It closes on its own when you finish speaking, and you can stop it yourself. Your device asks for permission the first time; if you decline, only this feature stops working and everything else continues as before.</p>
+    <p><strong>What you say leaves your device.</strong> Turning speech into text is handled by Apple on iPhone and Google on Android. Audio or text may be sent to and processed by those companies' servers, where <strong>their privacy policies apply</strong>. TodoMato never receives or stores that audio.</p>
+    <p>The app <strong>does not record or keep any audio.</strong> Only the resulting text goes into the task field, and that text stays on your device like any other task.</p>
+    <p>If you never use voice input, the app <strong>does not connect to the internet.</strong></p>
 
     <h3>Notifications</h3>
     <p>Reminders are scheduled on the device itself. No information leaves your device for notifications.</p>
+
+    <h3>Reading your calendar</h3>
+    <p>If you choose to, events from your device calendar (the iPhone Calendar and any Google account connected to it) can be shown alongside your own in the app's calendar. <strong>This is off by default</strong>, and your device asks for permission when you turn it on. You can turn it off again at any time in Settings.</p>
+    <p>The app only <strong>reads</strong> those events. It never writes, edits or deletes anything in your calendar. What it reads is used to draw the screen and nothing more — <strong>it is not stored separately and never leaves your device.</strong></p>
+
+    <h3>Links you add</h3>
+    <p>You can attach a web address to a task or to one of its steps. Like everything else, that address is stored <strong>on your device only</strong>.</p>
+    <p>Tapping it hands the address to your device's browser. <strong>The app itself never connects to that address or fetches anything from it.</strong> What happens after the browser takes over is governed by that browser's and that website's own policies.</p>
 
     <h3>Deleting your data</h3>
     <p>If you delete the app, the saved data goes with it. There is no backup, so write down anything you want to keep.</p>
